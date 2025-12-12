@@ -1,0 +1,15 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in); 
+	    double a=sc.nextInt();
+	    double surface=6*a*a;
+	    double vol=a*a*a;
+	    double perim=12*a;
+	    
+	    System.out.println(surface);
+	    System.out.println(vol);
+	    System.out.println(perim);
+	}
+}

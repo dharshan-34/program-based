@@ -1,0 +1,14 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in); 
+	    double a=sc.nextInt();
+	    double b=sc.nextInt();
+	   
+	    double surf=2*Math.PI*a*(a+b);
+	    double volume=Math.PI*a*a*b;
+	    System.out.println(surf);
+	    System.out.println(volume);
+}
+}

@@ -1,0 +1,13 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in); 
+	    double a=sc.nextInt();
+	   
+	    double surface=4*Math.PI*a*a;
+	    double volume=(4/3)*Math.PI*a*a*a;
+	    System.out.println(surface);
+	    System.out.println(volume);
+}
+}

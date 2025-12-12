@@ -1,0 +1,12 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in); 
+	    int sq=sc.nextInt();
+	    int sqr=sc.nextInt();
+	    int perim=2*(sq+sqr);
+	    
+	    System.out.println(perim);
+	}
+}
